@@ -3,186 +3,6 @@
   <channel id="radio-santec.webtv.es">
     <display-name>Radio Santec WebTV ES</display-name>
   </channel>
-  <programme start="20261215095200 +0000" stop="20261215101430 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Oracíon meditativa. Cristo es la redención en nosotros.</title>
-    <desc lang="es">Oracíon meditativa. Cristo es la redención en nosotros.</desc>
-  </programme>
-  <programme start="20261215102430 +0000" stop="20261215113030 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Todo es comunicación</title>
-    <desc lang="es">La era mesiánica sofiánica. Todo es comunicación. Enseñanzas espirituales divinas de Gabriele, la profeta y enviada de Dios, dadas en marzo de 2019</desc>
-  </programme>
-  <programme start="20261215113930 +0000" stop="20261215115700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Aquí estamos en casa - animales en la tierra de la paz 3ª parte</title>
-    <desc lang="es">Aquí estamos en casa - animales en la tierra de la paz 3ª parte</desc>
-  </programme>
-  <programme start="20261215115700 +0000" stop="20261215123400 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Meditación de sanación: El buen pastor, el Espíritu del Cristo de Dios en cada alma</title>
-    <desc lang="es">Meditación de sanación: El buen pastor, el Espíritu del Cristo de Dios en cada alma</desc>
-  </programme>
-  <programme start="20261215123730 +0000" stop="20261215125130 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Horas estelares con Gabriele: El gran amor llama: ¡Despertad a la unidad!</title>
-    <desc lang="es">Horas estelares con Gabriele: El gran amor llama: ¡Despertad a la unidad!</desc>
-  </programme>
-  <programme start="20261215125530 +0000" stop="20261215130700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Música clásica para el alma. Los conciertos de la Santec Music Orchestra</title>
-    <desc lang="es">Música clásica para el alma: Adagio y allegro del Concierto para violoncello y orquesta N° 2 en Re mayor, de Joseph Haydn (sept. 2014)</desc>
-  </programme>
-  <programme start="20261215130730 +0000" stop="20261215132230 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El serafín de la Sabiduría divina, Gabriele-Sophia, se manifestó durante la fiesta de agradecimiento por la cosecha el 3 de octubre de 2026 del año 3 de la Era mesiánica sofiánica</title>
-    <desc lang="es">El serafín de la Sabiduría divina, Gabriele-Sophia, se manifestó durante la fiesta de agradecimiento por la cosecha el 3 de octubre de 2026 del año 3 de la Era mesiánica sofiánica</desc>
-  </programme>
-  <programme start="20261215133100 +0000" stop="20261215140030 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Interiorización. Nacimiento en el amor de Dios</title>
-    <desc lang="es">Interiorización. Nacimiento en el amor de Dios</desc>
-  </programme>
-  <programme start="20261215140930 +0000" stop="20261215143200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Horas estelares con Gabriele: No estamos solos. Somos amados</title>
-    <desc lang="es">Horas estelares con Gabriele: No estamos solos. Somos amados</desc>
-  </programme>
-  <programme start="20261215143500 +0000" stop="20261215145830 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Cristo, el poder del amor, vive en nosotros</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261215150330 +0000" stop="20261215151630 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Sus pensamientos son su día: Confía en Cristo</title>
-    <desc lang="es">Meditación con imágenes con impulsos para el día</desc>
-  </programme>
-  <programme start="20261215151800 +0000" stop="20261215153900 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Aquí estamos en casa - animales en la tierra de la paz 2ª parte</title>
-    <desc lang="es">Aquí estamos en casa - animales en la tierra de la paz 2ª parte</desc>
-  </programme>
-  <programme start="20261215154230 +0000" stop="20261215162330 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Meditaciones cristiano-originarias. (Curso 1º, med. 12)</title>
-    <desc lang="es">Meditaciones cristiano-originarias. (Curso 1º, med. 12): «Yo veo en todo el amor de Dios»</desc>
-  </programme>
-  <programme start="20261215163930 +0000" stop="20261215165100 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Liobaní: Luz y sombras en el alma y en el ser humano.</title>
-    <desc lang="es">La escuela para la Nueva Jerusalén, para otra época – bajo el signo del Cristo de Dios, del amor a Dios y al prójimo.</desc>
-  </programme>
-  <programme start="20261215165330 +0000" stop="20261215170700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">LIOBANÍ: &quot;No eduquéis a vuestros hijos de forma autoritaria, sed ejemplos positivos&quot;</title>
-    <desc lang="es">La Escuela-LIOBANÍ para jóvenes y adultos: Yo aconsejo. Y tú ¿lo aceptas? 3</desc>
-  </programme>
-  <programme start="20261215170930 +0000" stop="20261215173400 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">La sabiduría es la acción y la plenitud de la vida</title>
-    <desc lang="es">La sabiduría es la acción y la plenitud de la vida</desc>
-  </programme>
-  <programme start="20261215174000 +0000" stop="20261215180700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El embotamiento de la tradición y el despertar en Cristo</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261215181500 +0000" stop="20261215184230 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Mi vida que yo mismo elegí. 2ª parte</title>
-    <desc lang="es">Mi vida que yo mismo elegí. 2ª parte</desc>
-  </programme>
-  <programme start="20261215184930 +0000" stop="20261215191200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Horas estelares con Gabriele: No estamos solos. Somos amados</title>
-    <desc lang="es">Horas estelares con Gabriele: No estamos solos. Somos amados</desc>
-  </programme>
-  <programme start="20261215191830 +0000" stop="20261215201400 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Recogimiento Interno. Parte 3: Grabación original  de la serie: Las grandes enseñanzas cósmicas. Dada a través de Gabriele</title>
-    <desc lang="es">Recogimiento Interno. Parte 3: Grabación original  de la serie: Las grandes enseñanzas cósmicas. Dada a través de Gabriele</desc>
-  </programme>
-  <programme start="20261215202000 +0000" stop="20261215203830 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El teléfono de Cristo - Cristo en Mí, Cristo en mi prójimo</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261215205000 +0000" stop="20261215214630 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Muerte, ¿dónde están tus sombras?</title>
-    <desc lang="es">Programa especial con el tema «Muerte, ¿dónde están tus sombras?», dado desde la plenitud de la Sabiduría divina en noviembre de 2021</desc>
-  </programme>
-  <programme start="20261215215300 +0000" stop="20261215224600 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">3ª parte. Los preparativos para la disolución de todas las formas condensadas y la segunda venida del Cristo de Dios.</title>
-    <desc lang="es">Parte 3: El retorno de los hijos de Dios. El regreso a la unidad con todo lo que vive y el Amor eterno.</desc>
-  </programme>
-  <programme start="20261215225300 +0000" stop="20261215231700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Tercer adviento. Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</title>
-    <desc lang="es">Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</desc>
-  </programme>
-  <programme start="20261215232330 +0000" stop="20261215234700 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Cristo, el poder del amor, vive en nosotros</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261215235100 +0000" stop="20261216000930 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">La llamada de Gabriele (1): La llamada de Gabriele, la profeta y enviada de Dios, en la era mesiánica, sofiánica, del lirio, del amor a Dios y al prójimo</title>
-    <desc lang="es">La llamada de Gabriele (1): La llamada de Gabriele, la profeta y enviada de Dios, en la era mesiánica, sofiánica, del lirio, del amor a Dios y al prójimo</desc>
-  </programme>
-  <programme start="20261216001800 +0000" stop="20261216002500 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Somos las colectividades libres - Une y sé (13)</title>
-    <desc lang="es">Vive el instante -y te verás y te reconocerás a ti mismo</desc>
-  </programme>
-  <programme start="20261216002800 +0000" stop="20261216005200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Las colectividades libres bajo el signo del Lirio: ¿Estamos buscando a Dios?</title>
-    <desc lang="es">Las colectividades libres bajo el signo del Lirio: ¿Estamos buscando a Dios?</desc>
-  </programme>
-  <programme start="20261216005700 +0000" stop="20261216013800 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El Médico y Sanador interno. Sanar en cuerpo y alma por la fuerza del Cristo de Dios. (5) - En la calma se encuentra la fuerza para la sanación. ¿Dónde están los bloqueos?</title>
-    <desc lang="es">El Médico y Sanador interno. Sanar en cuerpo y alma por la fuerza del Cristo de Dios. (5) - En la calma se encuentra la fuerza para la sanación. ¿Dónde están los bloqueos?</desc>
-  </programme>
-  <programme start="20261216014500 +0000" stop="20261216020930 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">¡Aprovechad el valioso tiempo!</title>
-    <desc lang="es">El Reino eterno: &quot;¡Aprovechad el valioso tiempo!&quot;</desc>
-  </programme>
-  <programme start="20261216021330 +0000" stop="20261216024430 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Lectura desde el Arca de la Alianza del Espíritu Libre, la Tienda de Dios: &quot;El Espíritu Libre. Dios en nosotros&quot;. De Gabriele. Parte 2&quot;</title>
-    <desc lang="es">Lectura desde el Arca de la Alianza del Espíritu Libre, la Tienda de Dios: &quot;El Espíritu Libre. Dios en nosotros&quot;&quot;. De Gabriele. Parte 2&quot;</desc>
-  </programme>
-  <programme start="20261216024830 +0000" stop="20261216031000 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Sentir en el corazón lo que significa la unidad</title>
-    <desc lang="es">Horas estelares con Gabriele</desc>
-  </programme>
-  <programme start="20261216032330 +0000" stop="20261216034730 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Tercer adviento. Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</title>
-    <desc lang="es">Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</desc>
-  </programme>
-  <programme start="20261216035430 +0000" stop="20261216045200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Conversando con... Peter Berthold, Catedrático en ornitología, sobre el tema: &quot;Salvar la biodiversidad. ¿Cómo?&quot;</title>
-    <desc lang="es">Conversando con... Peter Berthold, Catedrático en ornitología, sobre el tema: &quot;Salvar la biodiversidad. ¿Cómo?&quot;</desc>
-  </programme>
-  <programme start="20261216051000 +0000" stop="20261216052830 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El teléfono de Cristo - Cristo en Mí, Cristo en mi prójimo</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261216053030 +0000" stop="20261216054600 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Las colectividades libres bajo el signo del Lirio 13: Allí donde dos o tres estéis</title>
-    <desc lang="es">Las colectividades libres bajo el signo del Lirio 13: Allí donde dos o tres estéis</desc>
-  </programme>
-  <programme start="20261216054730 +0000" stop="20261216060030 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Sus pensamientos son su día: Nosotros mismos le damos forma a nuestra vida</title>
-    <desc lang="es">Meditación con imágenes con impulsos para el día</desc>
-  </programme>
-  <programme start="20261216060330 +0000" stop="20261216062500 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Sentir en el corazón lo que significa la unidad</title>
-    <desc lang="es">Horas estelares con Gabriele</desc>
-  </programme>
-  <programme start="20261216062800 +0000" stop="20261216070800 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Meditaciones cristiano-originarias. (Curso 1º, med. 10)</title>
-    <desc lang="es">Meditaciones cristiano-originarias. (Curso 1º, med. 10): «Yo vivo en Cristo, en Su presencia»</desc>
-  </programme>
-  <programme start="20261216072130 +0000" stop="20261216074200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El joven y el profeta. 6ª parte</title>
-    <desc lang="es">El joven y el profeta. 6ª parte</desc>
-  </programme>
-  <programme start="20261216074400 +0000" stop="20261216080600 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Liobaní: El espíritu de la montaña.</title>
-    <desc lang="es">La escuela para la Nueva Jerusalén, para otra época – bajo el signo del Cristo de Dios, del amor a Dios y al prójimo.</desc>
-  </programme>
-  <programme start="20261216081000 +0000" stop="20261216083400 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Tercer adviento. Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</title>
-    <desc lang="es">Medita y despierta la luz interna. Meditación para el tercer adviento: La fuerza básica de la Sabiduría</desc>
-  </programme>
-  <programme start="20261216084030 +0000" stop="20261216090730 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">El embotamiento de la tradición y el despertar en Cristo</title>
-    <desc lang="es">La verdadera escuela es la vida. Horas de enseñanza dadas desde la Sabiduría divina.</desc>
-  </programme>
-  <programme start="20261216091130 +0000" stop="20261216093200 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">La llamada de Gabriele (2): La aparición en la era mesiánica, sofiánica, que refleja nuevas generaciones bajo el signo del Cristo de Dios</title>
-    <desc lang="es">La llamada de Gabriele (2): La aparición en la era mesiánica, sofiánica, que refleja nuevas generaciones bajo el signo del Cristo de Dios</desc>
-  </programme>
-  <programme start="20261216093800 +0000" stop="20261216094500 +0000" channel="radio-santec.webtv.es">
-    <title lang="es">Somos las colectividades libres - Une y sé (14)</title>
-    <desc lang="es">Reencarnación –un don de gracia de la vida</desc>
-  </programme>
   <programme start="20261216094800 +0000" stop="20261216101130 +0000" channel="radio-santec.webtv.es">
     <title lang="es">Las colectividades libres bajo el signo del Lirio: ¿Cómo explorar el mundo de nuestros programas?</title>
     <desc lang="es">Las colectividades libres bajo el signo del Lirio: ¿Cómo explorar el mundo de nuestros programas?</desc>
@@ -4479,7 +4299,103 @@
     <title lang="es">Sophia TV</title>
     <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
   </programme>
-  <programme start="20270119095730 +0000" stop="20270119101253 +0000" channel="radio-santec.webtv.es">
+  <programme start="20270119095730 +0000" stop="20270119105730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119105730 +0000" stop="20270119115730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119115730 +0000" stop="20270119125730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119125730 +0000" stop="20270119135730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119135730 +0000" stop="20270119145730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119145730 +0000" stop="20270119155730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119155730 +0000" stop="20270119165730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119165730 +0000" stop="20270119175730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119175730 +0000" stop="20270119185730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119185730 +0000" stop="20270119195730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119195730 +0000" stop="20270119205730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119205730 +0000" stop="20270119215730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119215730 +0000" stop="20270119225730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119225730 +0000" stop="20270119235730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270119235730 +0000" stop="20270120005730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120005730 +0000" stop="20270120015730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120015730 +0000" stop="20270120025730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120025730 +0000" stop="20270120035730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120035730 +0000" stop="20270120045730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120045730 +0000" stop="20270120055730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120055730 +0000" stop="20270120065730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120065730 +0000" stop="20270120075730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120075730 +0000" stop="20270120085730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120085730 +0000" stop="20270120095730 +0000" channel="radio-santec.webtv.es">
+    <title lang="es">Sophia TV</title>
+    <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
+  </programme>
+  <programme start="20270120095730 +0000" stop="20270120095859 +0000" channel="radio-santec.webtv.es">
     <title lang="es">Sophia TV</title>
     <desc lang="es">Sophia TV es un canal de televisión cristiano independiente. Los programas incluyen meditaciones, enseñanzas espirituales, así como programas infantiles y música clásica.</desc>
   </programme>
